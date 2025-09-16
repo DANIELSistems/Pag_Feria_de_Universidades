@@ -6,17 +6,17 @@
 
 // Parametros BD local      
 
-/*DEFINE('USER', 'root'); // Crea la constante USER con valor `root`
+DEFINE('USER', 'root'); // Crea la constante USER con valor `root`
 DEFINE('PW', '');
 DEFINE('HOST', 'localhost');
-DEFINE('BD', 'Feria_Universidades');*/
+DEFINE('BD', 'Feria_Universidades');
 
 // Parametros BD remota (infinityfree)
 
-DEFINE('USER', 'if0_39794537'); // Crea la constante USER con valor `root`
+/*DEFINE('USER', 'if0_39794537'); // Crea la constante USER con valor `root`
 DEFINE('PW', 'xLIyCrz2c7O2hKe');
 DEFINE('HOST', 'sql309.infinityfree.com');
-DEFINE('BD', 'if0_39794537_feria_universidades');
+DEFINE('BD', 'if0_39794537_feria_universidades');*/
 
 
 // Establecer la conexion con la BD

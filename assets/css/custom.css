@@ -108,23 +108,1119 @@ Custom Css
 
 .carousel-caption-custom {
     position: absolute;
-    top: 50%;
+    top: 5%;          /* ahora sí arriba */
     left: 50%;
-    transform: translate(-50%, -50%);
-    width: 80%; /* más ancho para dar espacio */
+    transform: translateX(-50%); /* solo centra horizontalmente */
+    bottom: auto;
+
+    width: 80%;
     text-align: center;
 
-    font-size: 8rem;       /* tamaño fijo, bien grande */
-    font-weight: 900;      /* bien grueso */
+    font-size: 3rem;       /* más razonable para móvil */
+    font-weight: 900;
     font-family: 'Roboto', sans-serif;
 
-    color: #ffffff;        /* blanco sólido */
+    color: #ffffff;
     z-index: 2;
 
-    /* para que siempre se lea sobre cualquier fondo */
     text-shadow: 0 0 15px rgba(0,0,0,0.9), 
                  2px 2px 8px rgba(0,0,0,0.7);
-    
-    letter-spacing: 5px;   /* espaciado entre letras */
-    
+
+    letter-spacing: 5px;
 }
+
+/* Ajusta las imágenes del carrusel */
+.carousel-item img {
+    width: 100%;
+    height: auto;          /* Mantiene proporción */
+    object-fit: cover;     /* Recorta para llenar el espacio sin deformarse */
+    object-position: center;
+    max-height: 90vh;      /* No más grande que la pantalla */
+  }
+  
+
+button{
+    display: inline-block;
+    text-decoration: none;
+    text-align: center;
+    padding: 4px 18px;                 
+    border-radius: 7px;   
+    color: white;
+    background-color: rgb(10, 21, 121);
+    gap: 10px;  
+
+}
+a{
+    color: white;
+}
+.pag_adm{
+    text-align:center ;
+}
+
+/* Contenedor del formulario Acompañante */
+.form-acompanante {
+    width: 400px;
+    margin: 50px auto;
+    padding: 25px;
+    background: #fff;
+    border-radius: 15px;
+    box-shadow: 0px 6px 20px rgba(0,0,0,0.2);
+    text-align: center;
+    font-family: 'Roboto', sans-serif;
+}
+
+/* Título principal */
+.form-acompanante h1 {
+    color: rgb(10, 21, 121);
+    font-size: 2rem;
+    margin-bottom: 15px;
+    font-weight: 700;
+}
+
+/* Subtítulo */
+.form-acompanante h2 {
+    color: #444;
+    font-size: 1.3rem;
+    margin-bottom: 20px;
+}
+
+/* Labels */
+.form-acompanante label {
+    display: block;
+    margin: 10px 0 5px;
+    font-weight: 600;
+    color: #333;
+    text-align: left;
+}
+
+/* Inputs */
+.form-acompanante input {
+    width: 100%;
+    padding: 10px;
+    border: 2px solid #ccc;
+    border-radius: 8px;
+    margin-bottom: 15px;
+    font-size: 1rem;
+    transition: 0.3s;
+}
+
+/* Efecto focus */
+.form-acompanante input:focus {
+    border-color: rgb(10, 21, 121);
+    outline: none;
+    box-shadow: 0 0 6px rgba(10, 21, 121, 0.5);
+}
+
+/* Botones */
+.form-acompanante .form-buttons {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+}
+
+.form-acompanante button {
+    flex: 1;
+    padding: 12px;
+    border: none;
+    border-radius: 8px;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+/* Botón registrar */
+.form-acompanante .btn-submit {
+    background: rgb(10, 21, 121);
+    color: #fff;
+}
+.form-acompanante .btn-submit:hover {
+    background: rgb(30, 50, 170);
+    transform: scale(1.05);
+}
+
+/* Botón volver */
+.form-acompanante .btn-back {
+    background: #ccc;
+    color: #000;
+}
+.form-acompanante .btn-back:hover {
+    background: #aaa;
+    transform: scale(1.05);
+}
+
+/* Contenedor del formulario Administrador */
+.form-administrador {
+    width: 450px;
+    margin: 50px auto;
+    padding: 25px;
+    background: #fff;
+    border-radius: 15px;
+    box-shadow: 0px 6px 20px rgba(0,0,0,0.2);
+    text-align: center;
+    font-family: 'Roboto', sans-serif;
+}
+
+/* Título principal */
+.form-administrador h1 {
+    color: rgb(10, 21, 121);
+    font-size: 2rem;
+    margin-bottom: 15px;
+    font-weight: 700;
+}
+
+/* Subtítulo */
+.form-administrador h2 {
+    color: #444;
+    font-size: 1.3rem;
+    margin-bottom: 20px;
+}
+
+/* Labels */
+.form-administrador label {
+    display: block;
+    margin: 10px 0 5px;
+    font-weight: 600;
+    color: #333;
+    text-align: left;
+}
+
+/* Inputs */
+.form-administrador input {
+    width: 100%;
+    padding: 10px;
+    border: 2px solid #ccc;
+    border-radius: 8px;
+    margin-bottom: 15px;
+    font-size: 1rem;
+    transition: 0.3s;
+}
+
+/* Efecto focus */
+.form-administrador input:focus {
+    border-color: rgb(10, 21, 121);
+    outline: none;
+    box-shadow: 0 0 6px rgba(10, 21, 121, 0.5);
+}
+
+/* Botones */
+.form-administrador .form-buttons {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+}
+
+.form-administrador button {
+    flex: 1;
+    padding: 12px;
+    border: none;
+    border-radius: 8px;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+/* Botón registrar */
+.form-administrador .btn-submit {
+    background: rgb(10, 21, 121);
+    color: #fff;
+}
+.form-administrador .btn-submit:hover {
+    background: rgb(30, 50, 170);
+    transform: scale(1.05);
+}
+
+/* Botón volver */
+.form-administrador .btn-back {
+    background: #ccc;
+    color: #000;
+}
+.form-administrador .btn-back:hover {
+    background: #aaa;
+    transform: scale(1.05);
+}
+
+/* Contenedor del formulario Apoyo */
+.form-apoyo {
+    width: 450px;
+    margin: 50px auto;
+    padding: 25px;
+    background: #fff;
+    border-radius: 15px;
+    box-shadow: 0px 6px 20px rgba(0,0,0,0.2);
+    text-align: center;
+    font-family: 'Roboto', sans-serif;
+}
+
+/* Título principal */
+.form-apoyo h1 {
+    color: rgb(10, 21, 121);
+    font-size: 2rem;
+    margin-bottom: 15px;
+    font-weight: 700;
+}
+
+/* Subtítulo */
+.form-apoyo h2 {
+    color: #444;
+    font-size: 1.3rem;
+    margin-bottom: 20px;
+}
+
+/* Labels */
+.form-apoyo label {
+    display: block;
+    margin: 10px 0 5px;
+    font-weight: 600;
+    color: #333;
+    text-align: left;
+}
+
+/* Inputs y select */
+.form-apoyo input,
+.form-apoyo select {
+    width: 100%;
+    padding: 10px;
+    border: 2px solid #ccc;
+    border-radius: 8px;
+    margin-bottom: 15px;
+    font-size: 1rem;
+    transition: 0.3s;
+}
+
+/* Estilo del input file */
+.form-apoyo input[type="file"] {
+    padding: 5px;
+    background: #f9f9f9;
+    cursor: pointer;
+}
+
+/* Focus */
+.form-apoyo input:focus,
+.form-apoyo select:focus {
+    border-color: rgb(10, 21, 121);
+    outline: none;
+    box-shadow: 0 0 6px rgba(10, 21, 121, 0.5);
+}
+
+/* Botones */
+.form-apoyo .form-buttons {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+}
+
+.form-apoyo button {
+    flex: 1;
+    padding: 12px;
+    border: none;
+    border-radius: 8px;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+/* Botón registrar */
+.form-apoyo .btn-submit {
+    background: rgb(10, 21, 121);
+    color: #fff;
+}
+.form-apoyo .btn-submit:hover {
+    background: rgb(30, 50, 170);
+    transform: scale(1.05);
+}
+
+/* Botón volver */
+.form-apoyo .btn-back {
+    background: #ccc;
+    color: #000;
+}
+.form-apoyo .btn-back:hover {
+    background: #aaa;
+    transform: scale(1.05);
+}
+
+
+/* Contenedor del formulario Colegio */
+.form-colegio {
+    width: 500px;
+    margin: 50px auto;
+    padding: 25px;
+    background: #fff;
+    border-radius: 15px;
+    box-shadow: 0px 6px 20px rgba(0,0,0,0.2);
+    text-align: center;
+    font-family: 'Roboto', sans-serif;
+}
+
+/* Título principal */
+.form-colegio h1 {
+    color: rgb(10, 21, 121);
+    font-size: 2rem;
+    margin-bottom: 15px;
+    font-weight: 700;
+}
+
+/* Subtítulo */
+.form-colegio h2 {
+    color: #444;
+    font-size: 1.3rem;
+    margin-bottom: 20px;
+}
+
+/* Labels */
+.form-colegio label {
+    display: block;
+    margin: 10px 0 5px;
+    font-weight: 600;
+    color: #333;
+    text-align: left;
+}
+
+/* Inputs */
+.form-colegio input {
+    width: 100%;
+    padding: 10px;
+    border: 2px solid #ccc;
+    border-radius: 8px;
+    margin-bottom: 15px;
+    font-size: 1rem;
+    transition: 0.3s;
+}
+
+/* Focus */
+.form-colegio input:focus {
+    border-color: rgb(10, 21, 121);
+    outline: none;
+    box-shadow: 0 0 6px rgba(10, 21, 121, 0.5);
+}
+
+/* Botones */
+.form-colegio .form-buttons {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+}
+
+.form-colegio button {
+    flex: 1;
+    padding: 12px;
+    border: none;
+    border-radius: 8px;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+/* Botón registrar */
+.form-colegio .btn-submit {
+    background: rgb(10, 21, 121);
+    color: #fff;
+}
+.form-colegio .btn-submit:hover {
+    background: rgb(30, 50, 170);
+    transform: scale(1.05);
+}
+
+/* Botón volver */
+.form-colegio .btn-back {
+    background: #ccc;
+    color: #000;
+}
+.form-colegio .btn-back:hover {
+    background: #aaa;
+    transform: scale(1.05);
+}
+
+
+/* Contenedor del formulario Delegado */
+.form-delegado {
+    width: 450px;
+    margin: 50px auto;
+    padding: 25px;
+    background: #fff;
+    border-radius: 15px;
+    box-shadow: 0px 6px 20px rgba(0,0,0,0.2);
+    text-align: center;
+    font-family: 'Roboto', sans-serif;
+}
+
+/* Título principal */
+.form-delegado h1 {
+    color: rgb(10, 21, 121);
+    font-size: 2rem;
+    margin-bottom: 15px;
+    font-weight: 700;
+}
+
+/* Subtítulo */
+.form-delegado h2 {
+    color: #444;
+    font-size: 1.3rem;
+    margin-bottom: 20px;
+}
+
+/* Labels */
+.form-delegado label {
+    display: block;
+    margin: 10px 0 5px;
+    font-weight: 600;
+    color: #333;
+    text-align: left;
+}
+
+/* Inputs y select */
+.form-delegado input,
+.form-delegado select {
+    width: 100%;
+    padding: 10px;
+    border: 2px solid #ccc;
+    border-radius: 8px;
+    margin-bottom: 15px;
+    font-size: 1rem;
+    transition: 0.3s;
+}
+
+/* Focus */
+.form-delegado input:focus,
+.form-delegado select:focus {
+    border-color: rgb(10, 21, 121);
+    outline: none;
+    box-shadow: 0 0 6px rgba(10, 21, 121, 0.5);
+}
+
+/* Botones */
+.form-delegado .form-buttons {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+}
+
+.form-delegado button {
+    flex: 1;
+    padding: 12px;
+    border: none;
+    border-radius: 8px;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+/* Botón registrar */
+.form-delegado .btn-submit {
+    background: rgb(10, 21, 121);
+    color: #fff;
+}
+.form-delegado .btn-submit:hover {
+    background: rgb(30, 50, 170);
+    transform: scale(1.05);
+}
+
+/* Botón volver */
+.form-delegado .btn-back {
+    background: #ccc;
+    color: #000;
+}
+.form-delegado .btn-back:hover {
+    background: #aaa;
+    transform: scale(1.05);
+}
+
+/* Contenedor del formulario Docente */
+.form-docente {
+    width: 500px;
+    margin: 50px auto;
+    padding: 25px;
+    background: #fff;
+    border-radius: 15px;
+    box-shadow: 0px 6px 20px rgba(0,0,0,0.2);
+    text-align: center;
+    font-family: 'Roboto', sans-serif;
+}
+
+/* Título principal */
+.form-docente h1 {
+    color: rgb(10, 21, 121);
+    font-size: 2rem;
+    margin-bottom: 15px;
+    font-weight: 700;
+}
+
+/* Subtítulo */
+.form-docente h2 {
+    color: #444;
+    font-size: 1.3rem;
+    margin-bottom: 20px;
+}
+
+/* Labels */
+.form-docente label {
+    display: block;
+    margin: 10px 0 5px;
+    font-weight: 600;
+    color: #333;
+    text-align: left;
+}
+
+/* Inputs y select */
+.form-docente input,
+.form-docente select {
+    width: 100%;
+    padding: 10px;
+    border: 2px solid #ccc;
+    border-radius: 8px;
+    margin-bottom: 15px;
+    font-size: 1rem;
+    transition: 0.3s;
+}
+
+/* Focus */
+.form-docente input:focus,
+.form-docente select:focus {
+    border-color: rgb(10, 21, 121);
+    outline: none;
+    box-shadow: 0 0 6px rgba(10, 21, 121, 0.5);
+}
+
+/* Botones */
+.form-docente .form-buttons {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+}
+
+.form-docente button {
+    flex: 1;
+    padding: 12px;
+    border: none;
+    border-radius: 8px;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+/* Botón registrar */
+.form-docente .btn-submit {
+    background: rgb(10, 21, 121);
+    color: #fff;
+}
+.form-docente .btn-submit:hover {
+    background: rgb(30, 50, 170);
+    transform: scale(1.05);
+}
+
+/* Botón volver */
+.form-docente .btn-back {
+    background: #ccc;
+    color: #000;
+}
+.form-docente .btn-back:hover {
+    background: #aaa;
+    transform: scale(1.05);
+}
+
+
+/* Contenedor del formulario Estudiante */
+.form-estudiante {
+    width: 500px;
+    margin: 50px auto;
+    padding: 25px;
+    background: #fff;
+    border-radius: 15px;
+    box-shadow: 0px 6px 20px rgba(0,0,0,0.2);
+    text-align: center;
+    font-family: 'Roboto', sans-serif;
+}
+
+/* Título principal */
+.form-estudiante h1 {
+    color: rgb(10, 21, 121);
+    font-size: 2rem;
+    margin-bottom: 15px;
+    font-weight: 700;
+}
+
+/* Subtítulo */
+.form-estudiante h2 {
+    color: #444;
+    font-size: 1.3rem;
+    margin-bottom: 20px;
+}
+
+/* Labels */
+.form-estudiante label {
+    display: block;
+    margin: 10px 0 5px;
+    font-weight: 600;
+    color: #333;
+    text-align: left;
+}
+
+/* Inputs y select */
+.form-estudiante input,
+.form-estudiante select {
+    width: 100%;
+    padding: 10px;
+    border: 2px solid #ccc;
+    border-radius: 8px;
+    margin-bottom: 15px;
+    font-size: 1rem;
+    transition: 0.3s;
+}
+
+/* Focus */
+.form-estudiante input:focus,
+.form-estudiante select:focus {
+    border-color: rgb(10, 21, 121);
+    outline: none;
+    box-shadow: 0 0 6px rgba(10, 21, 121, 0.5);
+}
+
+/* Botones */
+.form-estudiante .form-buttons {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+}
+
+.form-estudiante button {
+    flex: 1;
+    padding: 12px;
+    border: none;
+    border-radius: 8px;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+/* Botón registrar */
+.form-estudiante .btn-submit {
+    background: rgb(10, 21, 121);
+    color: #fff;
+}
+.form-estudiante .btn-submit:hover {
+    background: rgb(30, 50, 170);
+    transform: scale(1.05);
+}
+
+/* Botón volver */
+.form-estudiante .btn-back {
+    background: #ccc;
+    color: #000;
+}
+.form-estudiante .btn-back:hover {
+    background: #aaa;
+    transform: scale(1.05);
+}
+
+/* Contenedor del formulario Guía */
+.form-guia {
+    width: 450px;
+    margin: 50px auto;
+    padding: 25px;
+    background: #fff;
+    border-radius: 15px;
+    box-shadow: 0px 6px 20px rgba(0,0,0,0.2);
+    text-align: center;
+    font-family: 'Roboto', sans-serif;
+}
+
+/* Título principal */
+.form-guia h1 {
+    color: rgb(10, 21, 121);
+    font-size: 2rem;
+    margin-bottom: 15px;
+    font-weight: 700;
+}
+
+/* Subtítulo */
+.form-guia h2 {
+    color: #444;
+    font-size: 1.3rem;
+    margin-bottom: 20px;
+}
+
+/* Labels */
+.form-guia label {
+    display: block;
+    margin: 10px 0 5px;
+    font-weight: 600;
+    color: #333;
+    text-align: left;
+}
+
+/* Inputs y select */
+.form-guia input {
+    width: 100%;
+    padding: 10px;
+    border: 2px solid #ccc;
+    border-radius: 8px;
+    margin-bottom: 15px;
+    font-size: 1rem;
+    transition: 0.3s;
+}
+
+/* Estilo del input file */
+.form-guia input[type="file"] {
+    padding: 5px;
+    background: #f9f9f9;
+    cursor: pointer;
+}
+
+/* Focus */
+.form-guia input:focus {
+    border-color: rgb(10, 21, 121);
+    outline: none;
+    box-shadow: 0 0 6px rgba(10, 21, 121, 0.5);
+}
+
+/* Botones */
+.form-guia .form-buttons {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+}
+
+.form-guia button {
+    flex: 1;
+    padding: 12px;
+    border: none;
+    border-radius: 8px;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+/* Botón registrar */
+.form-guia .btn-submit {
+    background: rgb(10, 21, 121);
+    color: #fff;
+}
+.form-guia .btn-submit:hover {
+    background: rgb(30, 50, 170);
+    transform: scale(1.05);
+}
+
+/* Botón volver */
+.form-guia .btn-back {
+    background: #ccc;
+    color: #000;
+}
+.form-guia .btn-back:hover {
+    background: #aaa;
+    transform: scale(1.05);
+}
+
+
+/* Contenedor del formulario Ruta */
+.form-ruta {
+    width: 480px;
+    margin: 50px auto;
+    padding: 25px;
+    background: #fff;
+    border-radius: 15px;
+    box-shadow: 0px 6px 20px rgba(0,0,0,0.2);
+    text-align: center;
+    font-family: 'Roboto', sans-serif;
+}
+
+/* Título principal */
+.form-ruta h1 {
+    color: rgb(10, 21, 121);
+    font-size: 2rem;
+    margin-bottom: 15px;
+    font-weight: 700;
+}
+
+/* Subtítulo */
+.form-ruta h2 {
+    color: #444;
+    font-size: 1.3rem;
+    margin-bottom: 20px;
+}
+
+/* Labels */
+.form-ruta label {
+    display: block;
+    margin: 10px 0 5px;
+    font-weight: 600;
+    color: #333;
+    text-align: left;
+}
+
+/* Inputs y select */
+.form-ruta input,
+.form-ruta select {
+    width: 100%;
+    padding: 10px;
+    border: 2px solid #ccc;
+    border-radius: 8px;
+    margin-bottom: 15px;
+    font-size: 1rem;
+    transition: 0.3s;
+}
+
+/* Focus */
+.form-ruta input:focus,
+.form-ruta select:focus {
+    border-color: rgb(10, 21, 121);
+    outline: none;
+    box-shadow: 0 0 6px rgba(10, 21, 121, 0.5);
+}
+
+/* Botones */
+.form-ruta .form-buttons {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+}
+
+.form-ruta button {
+    flex: 1;
+    padding: 12px;
+    border: none;
+    border-radius: 8px;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+/* Botón registrar */
+.form-ruta .btn-submit {
+    background: rgb(10, 21, 121);
+    color: #fff;
+}
+.form-ruta .btn-submit:hover {
+    background: rgb(30, 50, 170);
+    transform: scale(1.05);
+}
+
+/* Botón volver */
+.form-ruta .btn-back {
+    background: #ccc;
+    color: #000;
+}
+.form-ruta .btn-back:hover {
+    background: #aaa;
+    transform: scale(1.05);
+}
+
+/* Contenedor del formulario Universidad */
+.form-universidad {
+    width: 500px;
+    margin: 50px auto;
+    padding: 25px;
+    background: #fff;
+    border-radius: 15px;
+    box-shadow: 0px 6px 20px rgba(0,0,0,0.2);
+    text-align: center;
+    font-family: 'Roboto', sans-serif;
+}
+
+/* Título principal */
+.form-universidad h1 {
+    color: rgb(10, 21, 121);
+    font-size: 2rem;
+    margin-bottom: 15px;
+    font-weight: 700;
+}
+
+/* Subtítulo */
+.form-universidad h2 {
+    color: #444;
+    font-size: 1.3rem;
+    margin-bottom: 20px;
+}
+
+/* Labels */
+.form-universidad label {
+    display: block;
+    margin: 10px 0 5px;
+    font-weight: 600;
+    color: #333;
+    text-align: left;
+}
+
+/* Inputs */
+.form-universidad input {
+    width: 100%;
+    padding: 10px;
+    border: 2px solid #ccc;
+    border-radius: 8px;
+    margin-bottom: 15px;
+    font-size: 1rem;
+    transition: 0.3s;
+}
+
+/* Focus */
+.form-universidad input:focus {
+    border-color: rgb(10, 21, 121);
+    outline: none;
+    box-shadow: 0 0 6px rgba(10, 21, 121, 0.5);
+}
+
+/* Botones */
+.form-universidad .form-buttons {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+}
+
+.form-universidad button {
+    flex: 1;
+    padding: 12px;
+    border: none;
+    border-radius: 8px;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+/* Botón registrar */
+.form-universidad .btn-submit {
+    background: rgb(10, 21, 121);
+    color: #fff;
+}
+.form-universidad .btn-submit:hover {
+    background: rgb(30, 50, 170);
+    transform: scale(1.05);
+}
+
+/* Botón volver */
+.form-universidad .btn-back {
+    background: #ccc;
+    color: #000;
+}
+.form-universidad .btn-back:hover {
+    background: #aaa;
+    transform: scale(1.05);
+}
+
+
+.pag_cons{
+
+    text-align: center;
+}
+
+.t_cons{
+
+    text-align: center;
+}
+
+.b_cons{
+
+    text-align: center;
+}
+
+/* Pie exclusivo para el botón de desarrolladores */
+.footer-dev {
+    background: #fff;           /* fondo blanco */
+    padding: 8px 0;             /* solo lo justo */
+    border-top: 1px solid #ddd; /* separador arriba */
+  }
+  
+  .footer-dev a.btn {
+    font-weight: 600;
+    border-radius: 8px;
+    padding: 6px 16px;
+  }
+  
+  /* Flechas decorativas */
+  .footer-dev .arrow-left,
+  .footer-dev .arrow-right {
+    font-size: 1.2rem;
+    font-weight: bold;
+    color: #198754;      /* mismo verde de Bootstrap */
+    vertical-align: middle;
+  }
+  
+  /* Opcional: animación al pasar el mouse */
+  .footer-dev a.btn:hover {
+    transform: scale(1.05);
+    transition: 0.2s ease;
+  }
+  
+  
+  /* Enlace de Instagram con flecha */
+.ig-link {
+    color: #E4405F;           /* color oficial Instagram */
+    font-weight: bold;
+    text-decoration: none;
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;                 /* espacio entre icono y flecha */
+    transition: transform 0.2s ease;
+  }
+  
+  .ig-link:hover {
+    transform: translateX(5px); /* se mueve un poco al pasar el mouse */
+  }
+  
+  .ig-link .arrow {
+    font-size: 1rem;
+  }
+
+  /* ===== Carrusel Hero Profesional ===== */
+.hero-carousel .hero-img {
+    width: 100%;
+    height: 350px;       /* todas las imágenes misma altura */
+    object-fit: cover;   /* recorta sin deformar */
+    border-radius: 12px; /* esquinas redondeadas */
+    box-shadow: 0 5px 15px rgba(0,0,0,0.15);
+    transition: transform 0.5s ease;
+  }
+  
+  .hero-carousel .hero-img:hover {
+    transform: scale(1.03);
+  }
+  
+  /* Textos */
+  .hero-carousel .hero-text h1 {
+    font-weight: 800;
+    margin-bottom: 15px;
+  }
+  
+  .hero-carousel .hero-text h3 {
+    font-weight: 600;
+    margin-bottom: 10px;
+  }
+  
+  /* Indicadores */
+  .hero-carousel .carousel-indicators li {
+    background-color: #198754;
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+  }
+  
+  .hero-carousel .carousel-indicators .active {
+    background-color: #0a1579; /* azul del colegio */
+  }
+  
+  /* Flechas de navegación */
+  .hero-carousel .carousel-control-prev i,
+  .hero-carousel .carousel-control-next i {
+    font-size: 2rem;
+    color: #198754;
+    background: rgba(255, 255, 255, 0.85);
+    padding: 8px;
+    border-radius: 50%;
+    transition: all 0.3s ease;
+  }
+  
+  .hero-carousel .carousel-control-prev i:hover,
+  .hero-carousel .carousel-control-next i:hover {
+    background: #198754;
+    color: #fff;
+  }
+  
+  
